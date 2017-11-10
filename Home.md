@@ -32,9 +32,12 @@ Here is LilyPad Arduino 328 Main Board pin:
 [duduadudua](http://duduadudua.blogspot.tw/2013/06/talleres-de-electro-textiles-y.html)    
 [LilyPad Arduino Projects 2007-2010](https://www.youtube.com/watch?v=L4a89n4ZJ5w)    
 [Safe&Turn - LilyPad Arduino Proyect](https://www.youtube.com/watch?v=9OpgzLhLjQ0)      
+[Go Bionic With These Wearable Arduino Projects](https://www.wired.com/2013/01/wearable-arduinos/)   
+...    
 
 ## 3. Challenge and Your Design   
-
+Most difficult thing is wiring. Because conductive wire can connect to each other, it also the reason cause shortcut.    
+      
 ## 4. Trials and errors 
 
 ## 5. Practice
