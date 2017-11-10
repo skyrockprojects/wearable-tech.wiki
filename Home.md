@@ -11,11 +11,14 @@ Welcome to the wearable-tech wiki!
 --------
 ## 1. Introduction to Lilypad    
 It's a small and washable Arduino.    
-There are different kinds of Lilypad Arduino.
+There are different kinds of Lilypad Arduino.    
 Like, 
-[LilyPad Arduino USB - ATmega32U4 Board](https://www.sparkfun.com/products/12049)
-[LilyPad Arduino 328 Main Board](https://www.sparkfun.com/products/13342)
-[LilyPad Arduino Simple Board](https://www.sparkfun.com/products/10274)
+[LilyPad Arduino USB - ATmega32U4 Board](https://www.sparkfun.com/products/12049)    
+[LilyPad Arduino 328 Main Board](https://www.sparkfun.com/products/13342)    
+[LilyPad Arduino Simple Board](https://www.sparkfun.com/products/10274)    
+
+### 1.1 LilyPad Arduino 328 Main Board
+We're going to use LilyPad Arduino 328 Main Board which is common and cheaper one.     
 
 
 
