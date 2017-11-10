@@ -4,7 +4,7 @@ Welcome to the wearable-tech wiki!
 --------
 1. Introduction to Lilypad    
 2. Product 
-3. Your Design    
+3. Challenge and Your Design    
 4. Trials and errors    
 5. Practice
 
@@ -30,7 +30,8 @@ Here is LilyPad Arduino 328 Main Board pin:
 
 ## 2. Product    
 
-## 3. Your Design   
+
+## 3. Challenge and Your Design   
 
 ## 4. Trials and errors 
 
