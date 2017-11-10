@@ -29,7 +29,9 @@ Here is LilyPad Arduino 328 Main Board pin:
 [How to connect a FTDI to Lilypad](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/FTDItoLilypad1.JPG)    
 
 ## 2. Product    
-
+[duduadudua](http://duduadudua.blogspot.tw/2013/06/talleres-de-electro-textiles-y.html)    
+[LilyPad Arduino Projects 2007-2010](https://www.youtube.com/watch?v=L4a89n4ZJ5w)    
+[Safe&Turn - LilyPad Arduino Proyect](https://www.youtube.com/watch?v=9OpgzLhLjQ0)      
 
 ## 3. Challenge and Your Design   
 
