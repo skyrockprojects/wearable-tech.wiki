@@ -37,3 +37,9 @@ void loop() {
 
 
 ## 2. [State Change Detection](https://www.arduino.cc/en/Tutorial/StateChangeDetection)
+Normally, when you click once button and it would turn on something, and click the other once, it should turn off.
+But what's the difference form pushbutton above?
+
+From 1. Push button, it just show the basic turn on and turn off, but you need to keep pushing to turn on.
+So, here is going to show you how to use code to click once and twice. 
+
