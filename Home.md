@@ -38,8 +38,16 @@ Here is LilyPad Arduino 328 Main Board pin:
 ### 3.1 Draw your idea and make it into a diagram     
 Most difficult thing is wiring. Because conductive wire can connect to each other, it also the reason cause shortcut.    
 
-### 3.2 Check all sensors are working frequently
+### 3.2 Put sensors in parallel not in series 
+Like a LED need at least 3.3V, so it get less voltage when put in series.
+
+### 3.3 Check all sensors are working frequently
 Make sure all the sensors sewing tightly, otherwise it won't work because it don't get power.        
 
-### 3.3 Make sure Lilypad's wires won't block your design
+### 3.4 Make sure Lilypad's wires won't block your design
 
+### 3.5 Upload the code 
+After connecting to FTDI and opening Arduino IDE.
+Coding part is same as the way we taught in Tinkercad or usually way.     
+And remember to choose the right port and Board.    
+![](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/Upload%20code%20to%20Lilypad.png)
