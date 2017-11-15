@@ -5,8 +5,7 @@ Welcome to the wearable-tech wiki!
 1. Introduction to Lilypad    
 2. Product 
 3. Challenge and Your Design    
-4. Trials and errors    
-5. Practice
+
 
 --------
 ## 1. Introduction to Lilypad    
@@ -35,8 +34,12 @@ Here is LilyPad Arduino 328 Main Board pin:
 ...    
 
 ## 3. Challenge and Your Design   
-Most difficult thing is wiring. Because conductive wire can connect to each other, it also the reason cause shortcut.    
-      
-## 4. Trials and errors 
 
-## 5. Practice
+### 3.1 Draw your idea and make it into a diagram     
+Most difficult thing is wiring. Because conductive wire can connect to each other, it also the reason cause shortcut.    
+
+### 3.2 Check all sensors are working frequently
+Make sure all the sensors sewing tightly, otherwise it won't work because it don't get power.        
+
+### 3.3 Make sure Lilypad's wires won't block your design
+
