@@ -25,7 +25,7 @@ But because it doesn't have a usb port, we need a [FTDI](https://www.google.com.
 
 Here is LilyPad Arduino 328 Main Board pin:    
 ![](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/Lilypad%20Arduino_PinOut.jpg)    
-[How to connect a FTDI to Lilypad](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/FTDItoLilypad1.JPG)    
+[How to connect a FTDI to Lilypad](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/FTDI%20to%20Lilypad.png)    
 
 ## 2. Product    
 [duduadudua](http://duduadudua.blogspot.tw/2013/06/talleres-de-electro-textiles-y.html)    
