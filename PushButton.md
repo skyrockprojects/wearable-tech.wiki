@@ -91,8 +91,8 @@ void loop() {
 For short, it's a logic.    
 But we just use a little bit of it's concept here.     
 
-| Round | lastState | state | buttonCounter | 
-| :----: |:--------:| :-----:|:-----:|
+| Round | lastState | state | buttonCounter | NOTE |
+| :----: |:--------:| :-----:|:-----:|:---  |
 | 1 | 0 | 0 | 0 | 
 | 2 | 0 | 1 | 1 | 
 | 3 | 1 | 0 | 1 | 
