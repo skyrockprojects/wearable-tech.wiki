@@ -116,3 +116,16 @@ That's why we need to use this one as a condition:
 ### 2.3 How we use "buttonCounter" to turn on/off LEDs:    
 Because of the value of buttonCounter is regular, we can figure by ourselves.    
 (Let's why we need to write down!)
+(1 = HIGH, 0 = LOW)    
+
+| Round | lastState | state | buttonCounter | NOTE1 | NOTE2 |
+| :----: |:--------:| :-----:|:-----:|:---:|:---:|
+| 1 | 0 | 0 | 0 | 
+| 2 | 0 | 1 | 1 | press one time | the time we want turn on something
+| 3 | 1 | 0 | 1 | 
+| 4 | 0 | 1 | 2 | press two times | the time we want turn off something
+| 5 | 1 | 0 | 2 | 
+| 6 | 0 | 1 | 3 | press three times | the time we want turn on something
+| 7 | 1 | 0 | 3 |     
+
+
