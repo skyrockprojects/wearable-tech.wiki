@@ -85,4 +85,11 @@ void loop() {
   
   
 }    
-```
+```     
+
+### 2.1 [Ture table](https://en.wikipedia.org/wiki/Truth_table)
+For short, it's a logic.    
+But we just use a little bit of it's concept here.     
+
+| Round | lastState | state | buttonCounter | 
+| :----: |:--------:| :-----:|:-----:|
