@@ -109,6 +109,6 @@ If so, we can use the method to distinguish every "click".
 One click means one turn on and one turn off.     
 No matter how long you push at once.  
 That's why we need to use this one as a condition:    
-```processing
+```C++
   if(state != lastState)
 ```     
