@@ -58,23 +58,23 @@ void loop() {
   state = digitalRead(buttonPin); // read the pushbutton input pin
       
   // compare the buttonState to its previous state
-  if(state != lastState){
-    
-    if(state == HIGH){
-      buttonCounter++;
+  if(state != lastState){ 
+    if(state == HIGH){ //press down
+      buttonCounter++; //count how many times of pressing down 
       Serial.print(buttonCounter);
       Serial.println("on");
       }
-    else{
+    else{ //press up
       
       Serial.print(buttonCounter);
       Serial.println("off");
       }
-    if(buttonCounter%2==0){
+    // %2 means the remainder of dividing by two
+    if(buttonCounter%2==0){  //the remainder of dividing by two equal 0
       Serial.println("LED off");
       digitalWrite(led,LOW);
       }
-    else{
+    else{  //the remainder of dividing by two equal 1
       Serial.println("LED on");
       digitalWrite(led,HIGH);
       }
@@ -106,9 +106,13 @@ But we just use a little bit of it's concept here.
 
 To save last state and state right now at same time.     
 If so, we can use the method to distinguish every "click".    
-One click means one turn on and one turn off.     
+One click means one press down and one press up.     
 No matter how long you push at once.  
 That's why we need to use this one as a condition:    
-```C++
+```processing
   if(state != lastState)
 ```     
+
+### 2.3 How we use "buttonCounter" to turn on/off LEDs:    
+Because of the value of buttonCounter is regular, we can figure by ourselves.    
+(Let's why we need to write down!)
