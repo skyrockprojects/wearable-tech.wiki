@@ -94,3 +94,9 @@ But we just use a little bit of it's concept here.
 | Round | lastState | state | buttonCounter | 
 | :----: |:--------:| :-----:|:-----:|
 | 1 | 0 | 0 | 0 | 
+| 2 | 0 | 1 | 1 | 
+| 3 | 1 | 0 | 1 | 
+| 4 | 0 | 1 | 2 | 
+| 5 | 1 | 0 | 2 | 
+| 6 | 0 | 1 | 3 | 
+| 7 | 1 | 0 | 3 | 
