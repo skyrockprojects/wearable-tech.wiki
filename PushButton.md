@@ -99,4 +99,10 @@ But we just use a little bit of it's concept here.
 | 4 | 0 | 1 | 2 | press two times
 | 5 | 1 | 0 | 2 | 
 | 6 | 0 | 1 | 3 | press three times
-| 7 | 1 | 0 | 3 | 
+| 7 | 1 | 0 | 3 |     
+
+### 2.2 We've already have "state" to record button state, why "lastState"?
+To save last state and state right now at same time.
+If so, we can use the method to distinguish every "click".
+One click means one turn on and one turn off. 
+No matter how long you push at once.
