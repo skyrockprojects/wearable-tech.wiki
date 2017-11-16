@@ -128,4 +128,6 @@ Because of the value of buttonCounter is regular, we can figure by ourselves.
 | 6 | 0 | 1 | 3 | press three times | the time we want turn on something
 | 7 | 1 | 0 | 3 |     
 
+When we want to turn on something, all the value of "buttonCounter" are odd number.
 
+So, you can make a guess, what's the sequence of value when we want to turn off?    
