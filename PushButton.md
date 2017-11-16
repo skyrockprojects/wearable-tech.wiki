@@ -12,7 +12,6 @@ We need to be aware that there can be variance in electronic signals and “nois
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/flow_thru_res-complete.gif)    
 (gif from http://nolatlabs.com)    
 In this case, we place the resistor in order to reduce noise at the push button’s negative pin.     
-![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/step%206.png)    
 
 
 * Copy and Paste the code:     
