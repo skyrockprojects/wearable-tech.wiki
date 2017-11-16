@@ -90,6 +90,7 @@ void loop() {
 ### 2.1 [Ture table](https://en.wikipedia.org/wiki/Truth_table)
 For short, it's a logic.    
 But we just use a little bit of it's concept here.     
+(1 = HIGH, 0 = LOW)    
 
 | Round | lastState | state | buttonCounter | NOTE |
 | :----: |:--------:| :-----:|:-----:|:---:|
@@ -106,4 +107,8 @@ But we just use a little bit of it's concept here.
 To save last state and state right now at same time.     
 If so, we can use the method to distinguish every "click".    
 One click means one turn on and one turn off.     
-No matter how long you push at once.    
+No matter how long you push at once.  
+That's why we need to use this one as a condition:    
+```processing
+  if(state != lastState)
+```     
