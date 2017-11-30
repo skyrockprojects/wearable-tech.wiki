@@ -47,7 +47,7 @@ Make sure all the sensors sewing tightly, otherwise it won't work because it don
 ### 3.4 Make sure Lilypad's wires won't block your design
 
 ### 3.5 Upload the code 
-[How to connect a FTDI to Lilypad](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/FTDI%20to%20Lilypad.png) 
+[How to connect a FTDI to Lilypad](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/FTDI%20to%20Lilypad.png)    
 After connecting to FTDI and opening Arduino IDE.
 Coding part is same as the way we taught in Tinkercad or usually way.     
 And remember to choose the right port and Board.    
