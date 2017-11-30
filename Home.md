@@ -24,7 +24,7 @@ But because it doesn't have a usb port, we need a [FTDI](https://www.google.com.
 
 Here is LilyPad Arduino 328 Main Board pin:    
 ![](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/Lilypad%20Arduino_PinOut.jpg)    
-[How to connect a FTDI to Lilypad](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/FTDI%20to%20Lilypad.png)    
+   
 
 ## 2. Product    
 [duduadudua](http://duduadudua.blogspot.tw/2013/06/talleres-de-electro-textiles-y.html)    
@@ -47,6 +47,7 @@ Make sure all the sensors sewing tightly, otherwise it won't work because it don
 ### 3.4 Make sure Lilypad's wires won't block your design
 
 ### 3.5 Upload the code 
+[How to connect a FTDI to Lilypad](https://github.com/skyrockprojects/wearable-tech/blob/master/Asset/FTDI%20to%20Lilypad.png) 
 After connecting to FTDI and opening Arduino IDE.
 Coding part is same as the way we taught in Tinkercad or usually way.     
 And remember to choose the right port and Board.    
