@@ -20,6 +20,11 @@ Piezobuzzer can use as input and output as well.
 So, as input we normally use **analogRead**.    
 But, as output we use **digitalWrite** to make sound in different frequency.    
 
+```PROCESSING
+analogRead(pin)
+digitalWrite(pin)
+```
+
 ### 3.1 Why analogRead?
 DigitalRead only read 1 and 0, so you can see 1 and 0 ONLY.
 But analogRead read 0~1023, more range can use.
