@@ -24,7 +24,7 @@ But, as output we use **digitalWrite** to make sound in different frequency.
 analogRead(pin)
 digitalWrite(pin)
 ```
-[source1](https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/)
+[source1](https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/)    
 [source2](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/)
 
 ### 3.1 Why analogRead?
