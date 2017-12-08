@@ -31,7 +31,8 @@ digitalWrite(pin)
 DigitalRead only read 1 and 0, so you can see 1 and 0 ONLY.
 But analogRead read 0~1023, more range can use.
 
-### 3.2 How to use digitalWrite?
+### 3.2 How to use digital pin?    
+Normally we can use digitalWrite as output control, but when we use buzzer,we use this one:     
 ```PROCESSING
     tone(buzzer,659,300);
 ```
